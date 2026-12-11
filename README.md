@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Antonio 👋
 
-<!--
-**ar70n/ar70n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS & Mathematics student at Universidad Autónoma de Madrid. I work on the **Model Context Protocol (MCP)**: I stress-test real implementations and report — and fix — the correctness bugs I find.
 
-Here are some ideas to get you started:
+**[mcp-tester](https://github.com/ar70n/mcp-tester)** — a black-box conformance and property-based fuzz tester for MCP servers, which I use to find spec violations in official SDKs, gateways and proxies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Recent upstream work**
+
+- Fixed a resumability data-leak / disconnect bug in `mark3labs/mcp-go` ([#1465](https://github.com/mark3labs/mcp-go/pull/1465), fixes [#1464](https://github.com/mark3labs/mcp-go/issues/1464))
+- Fixed & merged robustness bugs in `punkpeye/mcp-remote`
+- Reported protocol bugs in the official Python, TypeScript and Rust SDKs, FastMCP, ToolHive, Arcade and others — full list in the [mcp-tester findings](https://github.com/ar70n/mcp-tester#real-world-findings)
+
+📫 [LinkedIn](https://www.linkedin.com/in/antonio-moronno-moreno-ba526b282) · open to software engineering internships & new-grad roles.
